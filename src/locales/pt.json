@@ -15,7 +15,7 @@
     "httpsRequired": "O Outlook requer um endereço HTTPS para iniciar sessão. Um URL http:// simples (incluindo http://localhost) não funcionará — execute a ponte HTTPS local e utilize https://localhost:5174 em alternativa.",
     "instanceSaved": "Instância guardada: {url}",
     "noAccount": "Novo no Synaplan?",
-    "createAccount": "Criar uma conta gratuita",
+    "createAccount": "Criar uma conta",
     "devSettingsLabel": "Definições de programador",
     "localDevHint": "A maioria dos utilizadores pode manter web.synaplan.com. Altere este endereço apenas para ligar ao seu próprio servidor Synaplan auto-hospedado — tem de começar por https://."
   },

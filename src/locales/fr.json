@@ -15,7 +15,7 @@
     "httpsRequired": "Outlook exige une adresse HTTPS pour la connexion. Une simple URL http:// (y compris http://localhost) ne fonctionnera pas — lancez le pont HTTPS local et utilisez plutôt https://localhost:5174.",
     "instanceSaved": "Instance enregistrée : {url}",
     "noAccount": "Nouveau sur Synaplan ?",
-    "createAccount": "Créer un compte gratuit",
+    "createAccount": "Créer un compte",
     "devSettingsLabel": "Paramètres dév.",
     "localDevHint": "La plupart des utilisateurs peuvent conserver web.synaplan.com. Ne modifiez cette adresse que pour vous connecter à votre propre serveur Synaplan auto-hébergé — elle doit commencer par https://."
   },

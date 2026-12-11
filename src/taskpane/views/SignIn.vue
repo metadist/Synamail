@@ -3,12 +3,16 @@ import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import ActionButton from '@/taskpane/components/ActionButton.vue'
 import Toast from '@/taskpane/components/Toast.vue'
-import { signIn, defaultBaseUrl } from '@/taskpane/composables/useAuth'
+import { signIn, defaultBaseUrl, DEFAULT_BASE_URL } from '@/taskpane/composables/useAuth'
 import { errorMessage } from '@shared/synaplan-client'
 import { setPreferredBaseUrl } from '@/taskpane/composables/useRoamingSettings'
 import { go } from '@/taskpane/router'
 
-const { t } = useI18n()
+/** The pricing page of the Synaplan website. It exists in English and German. */
+const PRICING_URL = 'https://www.synaplan.com/pricing'
+const PRICING_URL_DE = 'https://www.synaplan.com/de/pricing'
+
+const { t, locale } = useI18n()
 const loading = ref(false)
 const error = ref<string | null>(null)
 const status = ref<string | null>(null)
@@ -37,9 +41,23 @@ function validate(url: string): string | null {
 
 const dirty = computed(() => normalize(baseUrlOverride.value) !== savedUrl.value)
 
-/** Registration page on the chosen instance (falls back to the default). */
-const registerUrl = computed(() => {
+/** True when the address is the hosted platform, whatever its case or path. */
+function isHostedPlatform(url: string): boolean {
+  try {
+    return new URL(url).origin === DEFAULT_BASE_URL
+  } catch {
+    return false
+  }
+}
+
+/**
+ * Where a new user gets an account on the chosen instance (falls back to the
+ * default). The hosted platform sells plans, so its link opens the pricing
+ * page of the website. Any other instance keeps its own registration page.
+ */
+const createAccountUrl = computed(() => {
   const base = validate(baseUrlOverride.value) ? defaultBaseUrl() : normalize(baseUrlOverride.value)
+  if (isHostedPlatform(base)) return locale.value === 'de' ? PRICING_URL_DE : PRICING_URL
   return `${base}/register`
 })
 
@@ -121,7 +139,7 @@ async function handleClick(): Promise<void> {
 
     <p class="syn-muted signin__create">
       {{ t('signIn.noAccount') }}
-      <a :href="registerUrl" target="_blank" rel="noopener noreferrer">{{
+      <a :href="createAccountUrl" target="_blank" rel="noopener noreferrer">{{
         t('signIn.createAccount')
       }}</a>
     </p>

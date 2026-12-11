@@ -71,9 +71,10 @@ _HTML-Formatierung ist erlaubt. Max. ~3000 Zeichen._
 </p>
 
 <p>
-  <b>Voraussetzungen.</b> Ein kostenloses Synaplan-Konto (web.synaplan.com) — oder Ihre eigene,
-  selbst gehostete Synaplan-Instanz. Funktioniert in Outlook im Web (Windows, Mac und Linux), im
-  neuen Outlook für Windows, im klassischen Outlook 2024 und in Outlook für Mac.
+  <b>Voraussetzungen.</b> Ein Synaplan-Konto mit kostenpflichtigem Tarif
+  (www.synaplan.com/de/pricing) — oder Ihre eigene, selbst gehostete Synaplan-Instanz. Funktioniert
+  in Outlook im Web (Windows, Mac und Linux), im neuen Outlook für Windows, im klassischen Outlook
+  2024 und in Outlook für Mac.
 </p>
 ```
 
@@ -97,7 +98,7 @@ Datenschutz von Grund auf: Ihre Daten werden in Ihrem eigenen Synaplan-Workspace
 
 Open Source: Apache-Lizenz 2.0; vollständiger Quellcode auf GitHub (github.com/metadist/Synamail).
 
-Voraussetzungen: ein kostenloses Synaplan-Konto (web.synaplan.com) oder eine selbst gehostete Instanz. Funktioniert in Outlook im Web (Windows, Mac, Linux), im neuen Outlook für Windows, im klassischen Outlook 2024 und in Outlook für Mac.
+Voraussetzungen: ein Synaplan-Konto mit kostenpflichtigem Tarif (www.synaplan.com/de/pricing) oder eine selbst gehostete Instanz. Funktioniert in Outlook im Web (Windows, Mac, Linux), im neuen Outlook für Windows, im klassischen Outlook 2024 und in Outlook für Mac.
 ```
 
 ---

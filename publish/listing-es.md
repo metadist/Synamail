@@ -70,9 +70,9 @@ _Se permite formato HTML. Máx. ~3000 caracteres._
 </p>
 
 <p>
-  <b>Requisitos.</b> Una cuenta gratuita de Synaplan (web.synaplan.com) o tu propia instancia de
-  Synaplan autoalojada. Funciona en Outlook en la web (Windows, Mac y Linux), el nuevo Outlook para
-  Windows, Outlook 2024 clásico y Outlook para Mac.
+  <b>Requisitos.</b> Una cuenta de Synaplan con un plan de pago (www.synaplan.com/pricing) o tu
+  propia instancia de Synaplan autoalojada. Funciona en Outlook en la web (Windows, Mac y Linux), el
+  nuevo Outlook para Windows, Outlook 2024 clásico y Outlook para Mac.
 </p>
 ```
 
@@ -96,7 +96,7 @@ Privacidad por diseño: tus datos se almacenan y procesan en tu propio espacio d
 
 Código abierto: Licencia Apache 2.0; código fuente completo en GitHub (github.com/metadist/Synamail).
 
-Requisitos: una cuenta gratuita de Synaplan (web.synaplan.com) o una instancia autoalojada. Funciona en Outlook en la web (Windows, Mac, Linux), el nuevo Outlook para Windows, Outlook 2024 clásico y Outlook para Mac.
+Requisitos: una cuenta de Synaplan con un plan de pago (www.synaplan.com/pricing) o una instancia autoalojada. Funciona en Outlook en la web (Windows, Mac, Linux), el nuevo Outlook para Windows, Outlook 2024 clásico y Outlook para Mac.
 ```
 
 ---
