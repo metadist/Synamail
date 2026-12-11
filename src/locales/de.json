@@ -15,7 +15,7 @@
     "httpsRequired": "Outlook benötigt für die Anmeldung eine HTTPS-Adresse. Eine reine http://-URL (auch http://localhost) funktioniert nicht — starte die lokale HTTPS-Bridge und verwende stattdessen https://localhost:5174.",
     "instanceSaved": "Instanz gespeichert: {url}",
     "noAccount": "Neu bei Synaplan?",
-    "createAccount": "Kostenloses Konto erstellen",
+    "createAccount": "Konto erstellen",
     "devSettingsLabel": "Dev-Einstellungen",
     "localDevHint": "In den meisten Fällen können Sie web.synaplan.com beibehalten. Ändern Sie die Adresse nur, um eine eigene, selbst gehostete Synaplan-Instanz zu verbinden — sie muss mit https:// beginnen."
   },

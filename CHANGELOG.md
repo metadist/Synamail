@@ -28,6 +28,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **No promise of a free account.** The sign-in screen says "Create an account"
+  in all six locales. For the hosted platform the link opens the pricing page;
+  any other instance keeps its own registration page. The README and the four
+  store listings name a paid plan and the pricing page.
 - **Profiling is back on the Outlook taskpane.** The Home card creates a contact
   profile from the open email (`Create user profile`) and opens the full profile
   for search, save, ask, and delete. It talks to the `synamail` plugin routes

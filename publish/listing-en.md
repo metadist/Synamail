@@ -68,9 +68,9 @@ _HTML formatting is allowed. Max ~3000 characters._
 </p>
 
 <p>
-  <b>Requirements.</b> A free Synaplan account (web.synaplan.com) — or your own self-hosted Synaplan
-  instance. Works in Outlook on the web (Windows, Mac, and Linux), new Outlook for Windows, classic
-  Outlook 2024, and Outlook on Mac.
+  <b>Requirements.</b> A Synaplan account on a paid plan (www.synaplan.com/pricing) — or your own
+  self-hosted Synaplan instance. Works in Outlook on the web (Windows, Mac, and Linux), new Outlook
+  for Windows, classic Outlook 2024, and Outlook on Mac.
 </p>
 ```
 
@@ -94,7 +94,7 @@ Private by design: your data is stored and processed in your own Synaplan worksp
 
 Open source: licensed under the Apache License 2.0; full source on GitHub (github.com/metadist/Synamail).
 
-Requirements: a free Synaplan account (web.synaplan.com) or your own self-hosted instance. Works in Outlook on the web (Windows, Mac, Linux), new Outlook for Windows, classic Outlook 2024, and Outlook on Mac.
+Requirements: a Synaplan account on a paid plan (www.synaplan.com/pricing) or your own self-hosted instance. Works in Outlook on the web (Windows, Mac, Linux), new Outlook for Windows, classic Outlook 2024, and Outlook on Mac.
 ```
 
 ---

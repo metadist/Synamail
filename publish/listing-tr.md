@@ -69,9 +69,9 @@ _HTML biçimlendirmeye izin verilir. En fazla ~3000 karakter._
 </p>
 
 <p>
-  <b>Gereksinimler.</b> Ücretsiz bir Synaplan hesabı (web.synaplan.com) veya kendi barındırdığınız
-  Synaplan örneğiniz. Outlook web (Windows, Mac ve Linux), Windows için yeni Outlook, klasik Outlook
-  2024 ve Mac için Outlook'ta çalışır.
+  <b>Gereksinimler.</b> Ücretli bir plana sahip bir Synaplan hesabı (www.synaplan.com/pricing) veya
+  kendi barındırdığınız Synaplan örneğiniz. Outlook web (Windows, Mac ve Linux), Windows için yeni
+  Outlook, klasik Outlook 2024 ve Mac için Outlook'ta çalışır.
 </p>
 ```
 
@@ -95,7 +95,7 @@ Tasarımdan gelen gizlilik: verileriniz Almanya'daki sunucularda, kendi Synaplan
 
 Açık kaynak: Apache Lisansı 2.0; tüm kaynak kodu GitHub'da (github.com/metadist/Synamail).
 
-Gereksinimler: ücretsiz bir Synaplan hesabı (web.synaplan.com) veya kendi barındırdığınız bir örnek. Outlook web (Windows, Mac, Linux), Windows için yeni Outlook, klasik Outlook 2024 ve Mac için Outlook'ta çalışır.
+Gereksinimler: ücretli bir plana sahip bir Synaplan hesabı (www.synaplan.com/pricing) veya kendi barındırdığınız bir örnek. Outlook web (Windows, Mac, Linux), Windows için yeni Outlook, klasik Outlook 2024 ve Mac için Outlook'ta çalışır.
 ```
 
 ---

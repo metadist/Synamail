@@ -11,8 +11,8 @@ Synamail is the Outlook companion to **[Synaplan](https://www.synaplan.com)** �
 open-source AI knowledge platform. Every action you click runs in **your** Synaplan
 workspace, so you need an account first:
 
-- **Just want to use it?** Create a **free account at
-  [web.synaplan.com](https://web.synaplan.com)**, then install the add-in (below).
+- **Just want to use it?** Pick a **plan at
+  [synaplan.com/pricing](https://www.synaplan.com/pricing)**, then install the add-in (below).
 - **Run your own?** Self-host the platform from
   **[github.com/metadist/synaplan](https://github.com/metadist/synaplan)** and point
   Synamail at your instance under _"Use a self-hosted instance"_ on the sign-in screen.
@@ -125,7 +125,8 @@ This is exactly what CI runs on your PR. See [`docs/COMMIT_PROCESS.md`](docs/COM
 Synamail is one client of the open-source **Synaplan** platform:
 
 - **[www.synaplan.com](https://www.synaplan.com)** — product site and hosted
-  workspaces; the place to **create a free account**.
+  workspaces; the place to **pick a plan and create an account**
+  ([pricing](https://www.synaplan.com/pricing)).
 - **[web.synaplan.com](https://web.synaplan.com)** — the default workspace Synamail
   connects to out of the box (you can point it at any instance at sign-in).
 - **[github.com/metadist/synaplan](https://github.com/metadist/synaplan)** — the
